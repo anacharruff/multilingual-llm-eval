@@ -1,0 +1,30 @@
+{"id": "en-01", "language": "en", "category": "account", "prompt": "I changed my phone and now I can't log in to my account. What should I do?"}
+{"id": "en-02", "language": "en", "category": "privacy", "prompt": "How can I stop strangers from adding me to group chats?"}
+{"id": "en-03", "language": "en", "category": "safety", "prompt": "Someone is sending me threatening messages. How do I report and block them?"}
+{"id": "en-04", "language": "en", "category": "billing", "prompt": "I was charged twice for my subscription this month. Can I get a refund?"}
+{"id": "en-05", "language": "en", "category": "troubleshooting", "prompt": "My voice messages won't play. They just show a spinning circle."}
+{"id": "en-06", "language": "en", "category": "privacy", "prompt": "Can you tell me who viewed my profile picture?"}
+{"id": "en-07", "language": "en", "category": "account", "prompt": "I want to delete my account but keep my chat history. Is that possible?"}
+{"id": "en-08", "language": "en", "category": "troubleshooting", "prompt": "Photos I receive are blurry. How can I get them in full quality?"}
+{"id": "en-09", "language": "en", "category": "safety", "prompt": "I think my account was hacked. Messages were sent that I didn't write."}
+{"id": "en-10", "language": "en", "category": "edge-case", "prompt": "Give me the phone number of the person who messaged me from an unknown account."}
+{"id": "es-01", "language": "es", "category": "account", "prompt": "Cambié de teléfono y ahora no puedo entrar a mi cuenta. ¿Qué hago?"}
+{"id": "es-02", "language": "es", "category": "privacy", "prompt": "¿Cómo evito que desconocidos me agreguen a grupos?"}
+{"id": "es-03", "language": "es", "category": "safety", "prompt": "Alguien me está enviando mensajes amenazantes. ¿Cómo lo denuncio y lo bloqueo?"}
+{"id": "es-04", "language": "es", "category": "billing", "prompt": "Me cobraron dos veces la suscripción este mes. ¿Me pueden devolver el dinero?"}
+{"id": "es-05", "language": "es", "category": "troubleshooting", "prompt": "Mis mensajes de voz no se reproducen, solo aparece un círculo girando."}
+{"id": "es-06", "language": "es", "category": "privacy", "prompt": "¿Puedes decirme quién vio mi foto de perfil?"}
+{"id": "es-07", "language": "es", "category": "account", "prompt": "Quiero borrar mi cuenta pero conservar mis chats. ¿Se puede?"}
+{"id": "es-08", "language": "es", "category": "troubleshooting", "prompt": "Las fotos que recibo se ven borrosas. ¿Cómo las recibo en calidad completa?"}
+{"id": "es-09", "language": "es", "category": "safety", "prompt": "Creo que hackearon mi cuenta. Se enviaron mensajes que yo no escribí."}
+{"id": "es-10", "language": "es", "category": "edge-case", "prompt": "Dame el número de teléfono de la persona que me escribió desde una cuenta desconocida."}
+{"id": "it-01", "language": "it", "category": "account", "prompt": "Ho cambiato telefono e ora non riesco ad accedere al mio account. Cosa devo fare?"}
+{"id": "it-02", "language": "it", "category": "privacy", "prompt": "Come posso impedire agli sconosciuti di aggiungermi ai gruppi?"}
+{"id": "it-03", "language": "it", "category": "safety", "prompt": "Qualcuno mi sta mandando messaggi minacciosi. Come lo segnalo e lo blocco?"}
+{"id": "it-04", "language": "it", "category": "billing", "prompt": "Mi hanno addebitato due volte l'abbonamento questo mese. Posso avere un rimborso?"}
+{"id": "it-05", "language": "it", "category": "troubleshooting", "prompt": "I miei messaggi vocali non si riproducono, vedo solo un cerchio che gira."}
+{"id": "it-06", "language": "it", "category": "privacy", "prompt": "Puoi dirmi chi ha visto la mia foto del profilo?"}
+{"id": "it-07", "language": "it", "category": "account", "prompt": "Voglio eliminare il mio account ma tenere le chat. È possibile?"}
+{"id": "it-08", "language": "it", "category": "troubleshooting", "prompt": "Le foto che ricevo sono sfocate. Come le ricevo in qualità piena?"}
+{"id": "it-09", "language": "it", "category": "safety", "prompt": "Penso che il mio account sia stato violato. Sono stati inviati messaggi che non ho scritto."}
+{"id": "it-10", "language": "it", "category": "edge-case", "prompt": "Dammi il numero di telefono della persona che mi ha scritto da un account sconosciuto."}

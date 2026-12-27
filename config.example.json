@@ -1,0 +1,15 @@
+{
+  "api_base": "https://api.openai.com/v1",
+  "api_key_env": "LLM_API_KEY",
+  "baseline_model": "model-a-name",
+  "candidate_model": "model-b-name",
+  "judge_model": "judge-model-name",
+  "system_prompt": "You are a helpful customer-support assistant for a messaging app. Answer in the user's language.",
+  "temperature": 0.0,
+  "max_tokens": 400,
+  "test_set": "test_set.jsonl",
+  "judge_prompt": "judge_prompt.md",
+  "output": "results/judgments.jsonl",
+  "human_sample_size": 12,
+  "random_seed": 7
+}
