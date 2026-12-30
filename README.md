@@ -95,5 +95,4 @@ Read these by hand before trusting the judge: es-05, it-06
 ## About
 
 Built by Ana Charruff, drawing on her work evaluating candidate models for a multilingual
-AI support assistant at WhatsApp (Meta). Written with an AI coding agent (Claude) as an
-agentic-coding exercise.
+AI support assistant.
